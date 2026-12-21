@@ -1,133 +1,50 @@
 Title,Country,Date,Time,Impact,Forecast,Previous,URL
-BusinessNZ Services Index,NZD,12-13-2026,9:30pm,Low,,51.7,https://www.forexfactory.com/calendar/852-nz-businessnz-services-index
-Tankan Manufacturing Index,JPY,12-13-2026,11:50pm,Low,26,24,https://www.forexfactory.com/calendar/312-jn-tankan-manufacturing-index
-Tankan Non-Manufacturing Index,JPY,12-13-2026,11:50pm,Low,35,35,https://www.forexfactory.com/calendar/327-jn-tankan-non-manufacturing-index
-Rightmove HPI m/m,GBP,12-14-2026,12:01am,Low,,-1.8%,https://www.forexfactory.com/calendar/243-uk-rightmove-hpi-mm
-Revised Industrial Production m/m,JPY,12-14-2026,4:30am,Low,-1.6%,-1.6%,https://www.forexfactory.com/calendar/226-jn-revised-industrial-production-mm
-SECO Consumer Climate,CHF,12-14-2026,8:00am,Low,-40,-45,https://www.forexfactory.com/calendar/337-sz-seco-consumer-climate
-M2 Money Supply y/y,CNY,12-14-2026,9:02am,Low,7.1%,7.1%,https://www.forexfactory.com/calendar/476-ch-m2-money-supply-yy
-New Loans,CNY,12-14-2026,9:02am,Low,220B,-100B,https://www.forexfactory.com/calendar/477-ch-new-loans
-CPI m/m,CAD,12-14-2026,1:30pm,High,-0.4%,0.2%,https://www.forexfactory.com/calendar/80-ca-cpi-mm
-Median CPI y/y,CAD,12-14-2026,1:30pm,High,2.1%,2.0%,https://www.forexfactory.com/calendar/659-ca-median-cpi-yy
-Trimmed CPI y/y,CAD,12-14-2026,1:30pm,High,1.9%,1.8%,https://www.forexfactory.com/calendar/657-ca-trimmed-cpi-yy
-Common CPI y/y,CAD,12-14-2026,1:30pm,Medium,2.6%,2.5%,https://www.forexfactory.com/calendar/664-ca-common-cpi-yy
-Core CPI m/m,CAD,12-14-2026,1:30pm,Low,,0.4%,https://www.forexfactory.com/calendar/81-ca-core-cpi-mm
-Manufacturing Sales m/m,CAD,12-14-2026,1:30pm,Low,2.0%,0.0%,https://www.forexfactory.com/calendar/363-ca-manufacturing-sales-mm
-FOMC Member Musalem Speaks,USD,12-14-2026,1:30pm,Low,,,https://www.forexfactory.com/calendar/911-us-fomc-member-musalem-speaks
-CB Leading Index m/m,GBP,12-14-2026,2:30pm,Low,,-0.1%,https://www.forexfactory.com/calendar/299-uk-cb-leading-index-mm
-G20 Meetings,All,12-14-2026,4:15pm,Low,,,https://www.forexfactory.com/calendar/435-g20-meetings
-RBA Assist Gov Kent Speaks,AUD,12-14-2026,10:30pm,Low,,,https://www.forexfactory.com/calendar/521-au-rba-assist-gov-kent-speaks
-Westpac Consumer Sentiment,AUD,12-14-2026,11:30pm,Low,,-2.7%,https://www.forexfactory.com/calendar/338-au-westpac-consumer-sentiment
-New Home Prices m/m,CNY,12-15-2026,1:30am,Low,,-0.15%,https://www.forexfactory.com/calendar/902-ch-new-home-prices-mm
-Fixed Asset Investment ytd/y,CNY,12-15-2026,2:00am,Low,-8.3%,-8.1%,https://www.forexfactory.com/calendar/458-ch-fixed-asset-investment-ytdy
-Industrial Production y/y,CNY,12-15-2026,2:00am,Low,4.9%,4.8%,https://www.forexfactory.com/calendar/453-ch-industrial-production-yy
-NBS Press Conference,CNY,12-15-2026,2:00am,Low,,,https://www.forexfactory.com/calendar/469-ch-nbs-press-conference
-Retail Sales y/y,CNY,12-15-2026,2:00am,Low,0.8%,0.4%,https://www.forexfactory.com/calendar/470-ch-retail-sales-yy
-Unemployment Rate,CNY,12-15-2026,2:00am,Low,5.1%,5.1%,https://www.forexfactory.com/calendar/771-ch-unemployment-rate
-German WPI m/m,EUR,12-15-2026,7:00am,Low,0.5%,0.4%,https://www.forexfactory.com/calendar/291-ge-wpi-mm
-Unemployment Rate,GBP,12-15-2026,7:00am,High,4.6%,4.6%,https://www.forexfactory.com/calendar/58-uk-unemployment-rate
-Average Earnings Index 3m/y,GBP,12-15-2026,7:00am,Medium,3.4%,3.6%,https://www.forexfactory.com/calendar/180-uk-average-earnings-index-3my
-Claimant Count Change,GBP,12-15-2026,7:00am,Low,25.3K,33.2K,https://www.forexfactory.com/calendar/68-uk-claimant-count-change
-HMRC Payrolls Change,GBP,12-15-2026,7:00am,Low,-10K,-34K,https://www.forexfactory.com/calendar/934-uk-hmrc-payrolls-change
-PPI m/m,CHF,12-15-2026,7:30am,Low,0.8%,0.9%,https://www.forexfactory.com/calendar/96-sz-ppi-mm
-Industrial Production m/m,EUR,12-15-2026,10:00am,Low,-0.3%,0.2%,https://www.forexfactory.com/calendar/220-ez-industrial-production-mm
-German ZEW Economic Sentiment,EUR,12-15-2026,10:00am,Low,31.2,35.6,https://www.forexfactory.com/calendar/313-ge-zew-economic-sentiment
-ZEW Economic Sentiment,EUR,12-15-2026,10:00am,Low,23.5,26.5,https://www.forexfactory.com/calendar/314-ez-zew-economic-sentiment
-FOMC Member Bowman Speaks,USD,12-15-2026,12:00pm,Low,,,https://www.forexfactory.com/calendar/812-us-fomc-member-bowman-speaks
-Housing Starts,CAD,12-15-2026,1:15pm,Low,245K,245K,https://www.forexfactory.com/calendar/201-ca-housing-starts
-ADP Weekly Employment Change,USD,12-15-2026,1:15pm,Low,,9.0K,https://www.forexfactory.com/calendar/929-us-adp-weekly-employment-change
-Wholesale Sales m/m,CAD,12-15-2026,1:30pm,Low,-1.8%,0.7%,https://www.forexfactory.com/calendar/362-ca-wholesale-sales-mm
-Core PPI m/m,USD,12-15-2026,1:30pm,High,0.2%,0.3%,https://www.forexfactory.com/calendar/87-us-core-ppi-mm
-PPI m/m,USD,12-15-2026,1:30pm,High,-0.2%,0.3%,https://www.forexfactory.com/calendar/86-us-ppi-mm
-Empire State Manufacturing Index,USD,12-15-2026,1:30pm,Low,10.3,7.8,https://www.forexfactory.com/calendar/207-us-empire-state-manufacturing-index
-FOMC Member Bowman Speaks,USD,12-15-2026,3:00pm,Low,,,https://www.forexfactory.com/calendar/812-us-fomc-member-bowman-speaks
-GDT Price Index,NZD,12-15-2026,3:50pm,Low,,-3.6%,https://www.forexfactory.com/calendar/602-nz-gdt-price-index
-G20 Meetings,All,12-15-2026,4:15pm,Low,,,https://www.forexfactory.com/calendar/435-g20-meetings
-FOMC Member Williams Speaks,USD,12-15-2026,6:15pm,Low,,,https://www.forexfactory.com/calendar/518-us-fomc-member-williams-speaks
-BOC Gov Macklem Speaks,CAD,12-15-2026,7:20pm,Medium,,,https://www.forexfactory.com/calendar/840-ca-boc-gov-macklem-speaks
-Westpac Consumer Sentiment,NZD,12-15-2026,8:00pm,Low,,89.5,https://www.forexfactory.com/calendar/339-nz-westpac-consumer-sentiment
-TIC Long-Term Purchases,USD,12-15-2026,9:00pm,Low,,155.3B,https://www.forexfactory.com/calendar/372-us-tic-long-term-purchases
-API Weekly Statistical Bulletin,USD,12-15-2026,9:30pm,Low,,,https://www.forexfactory.com/calendar/754-us-api-weekly-statistical-bulletin
-Current Account,NZD,12-15-2026,9:45pm,Low,-9.30B,-1.67B,https://www.forexfactory.com/calendar/215-nz-current-account
-Flash Manufacturing PMI,AUD,12-15-2026,10:00pm,Low,,48.7,https://www.forexfactory.com/calendar/817-au-flash-manufacturing-pmi
-Flash Services PMI,AUD,12-15-2026,10:00pm,Low,,46.2,https://www.forexfactory.com/calendar/818-au-flash-services-pmi
-MI Leading Index m/m,AUD,12-15-2026,11:30pm,Low,,0.0%,https://www.forexfactory.com/calendar/303-au-mi-leading-index-mm
-Core Machinery Orders m/m,JPY,12-15-2026,11:50pm,Low,1.6%,-0.3%,https://www.forexfactory.com/calendar/354-jn-core-machinery-orders-mm
-Trade Balance,JPY,12-15-2026,11:50pm,Low,-0.81T,-0.77T,https://www.forexfactory.com/calendar/123-jn-trade-balance
-Flash Manufacturing PMI,JPY,12-16-2026,12:30am,Low,53.5,53.7,https://www.forexfactory.com/calendar/595-jn-flash-manufacturing-pmi
-Tertiary Industry Activity m/m,JPY,12-16-2026,4:30am,Low,0.7%,-0.5%,https://www.forexfactory.com/calendar/382-jn-tertiary-industry-activity-mm
-CPI y/y,GBP,12-16-2026,7:00am,High,3.7%,3.6%,https://www.forexfactory.com/calendar/82-uk-cpi-yy
-Core CPI y/y,GBP,12-16-2026,7:00am,Low,2.9%,2.8%,https://www.forexfactory.com/calendar/83-uk-core-cpi-yy
-PPI Input m/m,GBP,12-16-2026,7:00am,Low,-0.5%,2.2%,https://www.forexfactory.com/calendar/92-uk-ppi-input-mm
-PPI Output m/m,GBP,12-16-2026,7:00am,Low,-0.1%,0.4%,https://www.forexfactory.com/calendar/93-uk-ppi-output-mm
-RPI y/y,GBP,12-16-2026,7:00am,Low,4.5%,4.2%,https://www.forexfactory.com/calendar/84-uk-rpi-yy
-French Flash Manufacturing PMI,EUR,12-16-2026,8:15am,Medium,48.0,47.9,https://www.forexfactory.com/calendar/268-fr-flash-manufacturing-pmi
-French Flash Services PMI,EUR,12-16-2026,8:15am,Medium,48.1,46.6,https://www.forexfactory.com/calendar/269-fr-flash-services-pmi
-German Flash Manufacturing PMI,EUR,12-16-2026,8:30am,Medium,54.8,55.0,https://www.forexfactory.com/calendar/266-ge-flash-manufacturing-pmi
-German Flash Services PMI,EUR,12-16-2026,8:30am,Medium,54.7,54.0,https://www.forexfactory.com/calendar/267-ge-flash-services-pmi
-Flash Manufacturing PMI,EUR,12-16-2026,9:00am,Low,52.9,52.9,https://www.forexfactory.com/calendar/263-ez-flash-manufacturing-pmi
-Flash Services PMI,EUR,12-16-2026,9:00am,Low,51.6,51.2,https://www.forexfactory.com/calendar/244-ez-flash-services-pmi
-Flash Manufacturing PMI,GBP,12-16-2026,9:30am,Medium,52.9,52.7,https://www.forexfactory.com/calendar/837-uk-flash-manufacturing-pmi
-Flash Services PMI,GBP,12-16-2026,9:30am,Medium,53.0,52.0,https://www.forexfactory.com/calendar/836-uk-flash-services-pmi
-HPI y/y,GBP,12-16-2026,9:30am,Low,1.0%,1.2%,https://www.forexfactory.com/calendar/639-uk-hpi-yy
-Italian Trade Balance,EUR,12-16-2026,10:00am,Low,3.22B,2.08B,https://www.forexfactory.com/calendar/127-it-trade-balance
-Trade Balance,EUR,12-16-2026,10:00am,Low,-5.2B,-8.7B,https://www.forexfactory.com/calendar/120-ez-trade-balance
-Core Retail Sales m/m,USD,12-16-2026,1:30pm,High,-0.1%,0.6%,https://www.forexfactory.com/calendar/112-us-core-retail-sales-mm
-Retail Sales m/m,USD,12-16-2026,1:30pm,High,0.0%,0.2%,https://www.forexfactory.com/calendar/102-us-retail-sales-mm
-SNB Quarterly Bulletin,CHF,12-16-2026,2:00pm,Low,,,https://www.forexfactory.com/calendar/417-sz-snb-quarterly-bulletin
-FOMC Member Bowman Speaks,USD,12-16-2026,2:00pm,Low,,,https://www.forexfactory.com/calendar/812-us-fomc-member-bowman-speaks
-Capacity Utilization Rate,USD,12-16-2026,2:15pm,Low,76.8%,76.4%,https://www.forexfactory.com/calendar/192-us-capacity-utilization-rate
-Industrial Production m/m,USD,12-16-2026,2:15pm,Low,0.1%,-0.4%,https://www.forexfactory.com/calendar/191-us-industrial-production-mm
-Flash Manufacturing PMI,USD,12-16-2026,2:45pm,Low,54.0,54.5,https://www.forexfactory.com/calendar/552-us-flash-manufacturing-pmi
-Flash Services PMI,USD,12-16-2026,2:45pm,Low,54.4,54.7,https://www.forexfactory.com/calendar/583-us-flash-services-pmi
-Business Inventories m/m,USD,12-16-2026,3:00pm,Low,0.6%,0.5%,https://www.forexfactory.com/calendar/153-us-business-inventories-mm
-NAHB Housing Market Index,USD,12-16-2026,3:00pm,Low,25,25,https://www.forexfactory.com/calendar/162-us-nahb-housing-market-index
-Crude Oil Inventories,USD,12-16-2026,3:30pm,Low,,2.4M,https://www.forexfactory.com/calendar/10-us-crude-oil-inventories
-GDP q/q,NZD,12-16-2026,9:45pm,High,0.5%,0.2%,https://www.forexfactory.com/calendar/30-nz-gdp-qq
-MI Inflation Expectations,AUD,12-17-2026,12:00am,Low,,5.3%,https://www.forexfactory.com/calendar/293-au-mi-inflation-expectations
-Employment Change,AUD,12-17-2026,12:30am,High,20.5K,-43.5K,https://www.forexfactory.com/calendar/73-au-employment-change
-Unemployment Rate,AUD,12-17-2026,12:30am,High,4.9%,4.9%,https://www.forexfactory.com/calendar/64-au-unemployment-rate
-SECO Economic Forecasts,CHF,12-17-2026,8:00am,Low,,,https://www.forexfactory.com/calendar/479-sz-seco-economic-forecasts
-German ifo Business Climate,EUR,12-17-2026,9:00am,Low,90.7,90.6,https://www.forexfactory.com/calendar/316-ge-ifo-business-climate
-Final Core CPI y/y,EUR,12-17-2026,10:00am,Low,2.4%,2.4%,https://www.forexfactory.com/calendar/167-ez-final-core-cpi-yy
-Final CPI y/y,EUR,12-17-2026,10:00am,Low,3.7%,3.7%,https://www.forexfactory.com/calendar/166-ez-final-cpi-yy
-EU Economic Summit,EUR,12-17-2026,11:15am,Medium,,,https://www.forexfactory.com/calendar/369-ez-eu-economic-summit
-Monetary Policy Summary,GBP,12-17-2026,12:00pm,High,,,https://www.forexfactory.com/calendar/628-uk-monetary-policy-summary
-MPC Official Bank Rate Votes,GBP,12-17-2026,12:00pm,High,6-0-3,9-0-0,https://www.forexfactory.com/calendar/305-uk-mpc-official-bank-rate-votes
-Official Bank Rate,GBP,12-17-2026,12:00pm,High,4.25%,4.00%,https://www.forexfactory.com/calendar/15-uk-official-bank-rate
-Main Refinancing Rate,EUR,12-17-2026,1:15pm,High,2.90%,2.65%,https://www.forexfactory.com/calendar/12-ez-main-refinancing-rate
-Monetary Policy Statement,EUR,12-17-2026,1:15pm,High,,,https://www.forexfactory.com/calendar/825-ez-monetary-policy-statement
-Foreign Securities Purchases,CAD,12-17-2026,1:30pm,Low,,19.46B,https://www.forexfactory.com/calendar/374-ca-foreign-securities-purchases
-IPPI m/m,CAD,12-17-2026,1:30pm,Low,-0.2%,0.3%,https://www.forexfactory.com/calendar/90-ca-ippi-mm
-NHPI m/m,CAD,12-17-2026,1:30pm,Low,,-0.2%,https://www.forexfactory.com/calendar/259-ca-nhpi-mm
-RMPI m/m,CAD,12-17-2026,1:30pm,Low,-2.2%,-1.0%,https://www.forexfactory.com/calendar/91-ca-rmpi-mm
-Philly Fed Manufacturing Index,USD,12-17-2026,1:30pm,Medium,11.8,6.3,https://www.forexfactory.com/calendar/325-us-philly-fed-manufacturing-index
-Building Permits,USD,12-17-2026,1:30pm,Low,1.31M,1.30M,https://www.forexfactory.com/calendar/198-us-building-permits
-Housing Starts,USD,12-17-2026,1:30pm,Low,1.26M,1.31M,https://www.forexfactory.com/calendar/199-us-housing-starts
-Import Prices m/m,USD,12-17-2026,1:30pm,Low,-0.4%,1.1%,https://www.forexfactory.com/calendar/256-us-import-prices-mm
-Unemployment Claims,USD,12-17-2026,1:30pm,Low,195K,193K,https://www.forexfactory.com/calendar/11-us-unemployment-claims
-ECB Press Conference,EUR,12-17-2026,1:45pm,High,,,https://www.forexfactory.com/calendar/7-ez-ecb-press-conference
-Pending Home Sales m/m,USD,12-17-2026,3:00pm,Low,1.0%,-4.7%,https://www.forexfactory.com/calendar/233-us-pending-home-sales-mm
-Natural Gas Storage,USD,12-17-2026,3:30pm,Low,,-23B,https://www.forexfactory.com/calendar/26-us-natural-gas-storage
-MPC Member Mann Speaks,GBP,12-17-2026,7:00pm,Low,,,https://www.forexfactory.com/calendar/848-uk-mpc-member-mann-speaks
-FPI m/m,NZD,12-17-2026,9:45pm,Low,,-0.4%,https://www.forexfactory.com/calendar/101-nz-fpi-mm
-Trade Balance,NZD,12-17-2026,9:45pm,Low,-1630M,-2772M,https://www.forexfactory.com/calendar/121-nz-trade-balance
-National Core CPI y/y,JPY,12-17-2026,11:30pm,Low,2.6%,2.2%,https://www.forexfactory.com/calendar/174-jn-national-core-cpi-yy
-ANZ Business Confidence,NZD,12-18-2026,12:00am,Low,,57.0,https://www.forexfactory.com/calendar/319-nz-anz-business-confidence
-GfK Consumer Confidence,GBP,12-18-2026,12:01am,Low,-21,-22,https://www.forexfactory.com/calendar/188-uk-gfk-consumer-confidence
-BOJ Policy Rate,JPY,12-18-2026,3:30am,High,<1.50%,<1.25%,https://www.forexfactory.com/calendar/641-jn-boj-policy-rate
-Monetary Policy Statement,JPY,12-18-2026,3:30am,High,,,https://www.forexfactory.com/calendar/371-jn-monetary-policy-statement
-BOJ Press Conference,JPY,12-18-2026,6:30am,High,,,https://www.forexfactory.com/calendar/20-jn-boj-press-conference
-German GfK Consumer Climate,EUR,12-18-2026,7:00am,Low,-29.7,-30.2,https://www.forexfactory.com/calendar/335-ge-gfk-consumer-climate
-German PPI m/m,EUR,12-18-2026,7:00am,Low,-0.1%,1.4%,https://www.forexfactory.com/calendar/88-ge-ppi-mm
-Retail Sales m/m,GBP,12-18-2026,7:00am,Medium,-0.2%,0.7%,https://www.forexfactory.com/calendar/105-uk-retail-sales-mm
-Current Account,EUR,12-18-2026,9:00am,Low,10.2B,12.5B,https://www.forexfactory.com/calendar/218-ez-current-account
-CBI Industrial Order Expectations,GBP,12-18-2026,11:00am,Low,-13,-12,https://www.forexfactory.com/calendar/331-uk-cbi-industrial-order-expectations
-EU Economic Summit,EUR,12-18-2026,11:15am,Medium,,,https://www.forexfactory.com/calendar/369-ez-eu-economic-summit
-Core Retail Sales m/m,CAD,12-18-2026,1:30pm,Low,-1.1%,1.0%,https://www.forexfactory.com/calendar/103-ca-core-retail-sales-mm
-Retail Sales m/m,CAD,12-18-2026,1:30pm,Low,-1.2%,0.8%,https://www.forexfactory.com/calendar/104-ca-retail-sales-mm
-Current Account,USD,12-18-2026,1:30pm,Low,-324B,-246B,https://www.forexfactory.com/calendar/195-us-current-account
-Belgian NBB Business Climate,EUR,12-18-2026,2:00pm,Low,-14.1,-14.7,https://www.forexfactory.com/calendar/317-be-nbb-business-climate
-Revised UoM Consumer Sentiment,USD,12-18-2026,3:00pm,Medium,55.8,55.7,https://www.forexfactory.com/calendar/54-us-revised-uom-consumer-sentiment
-Revised UoM Inflation Expectations,USD,12-18-2026,3:00pm,Medium,,3.5%,https://www.forexfactory.com/calendar/238-us-revised-uom-inflation-expectations
-CB Leading Index m/m,USD,12-18-2026,3:00pm,Low,-0.1%,-0.3%,https://www.forexfactory.com/calendar/297-us-cb-leading-index-mm
+Private Sector Credit m/m,AUD,12-21-2026,12:30am,Low,0.4%,0.4%,https://www.forexfactory.com/calendar/344-au-private-sector-credit-mm
+1-y Loan Prime Rate,CNY,12-21-2026,1:00am,Low,3.00%,3.00%,https://www.forexfactory.com/calendar/777-ch-1-y-loan-prime-rate
+5-y Loan Prime Rate,CNY,12-21-2026,1:00am,Low,3.50%,3.50%,https://www.forexfactory.com/calendar/898-ch-5-y-loan-prime-rate
+Credit Card Spending y/y,NZD,12-21-2026,2:00am,Low,,5.0%,https://www.forexfactory.com/calendar/184-nz-credit-card-spending-yy
+German Buba Monthly Report,EUR,12-21-2026,11:00am,Low,,,https://www.forexfactory.com/calendar/581-ge-buba-monthly-report
+CBI Realized Sales,GBP,12-21-2026,11:00am,Low,8,9,https://www.forexfactory.com/calendar/329-uk-cbi-realized-sales
+Consumer Confidence,EUR,12-21-2026,3:00pm,Low,-17,-17,https://www.forexfactory.com/calendar/336-ez-consumer-confidence
+Monetary Policy Meeting Minutes,AUD,12-22-2026,12:30am,Low,,,https://www.forexfactory.com/calendar/307-au-monetary-policy-meeting-minutes
+Current Account,GBP,12-22-2026,7:00am,Low,-20.1B,-19.9B,https://www.forexfactory.com/calendar/197-uk-current-account
+Final GDP q/q,GBP,12-22-2026,7:00am,Low,0.7%,0.7%,https://www.forexfactory.com/calendar/35-uk-final-gdp-qq
+Public Sector Net Borrowing,GBP,12-22-2026,7:00am,Low,10.9B,17.0B,https://www.forexfactory.com/calendar/342-uk-public-sector-net-borrowing
+Revised Business Investment q/q,GBP,12-22-2026,7:00am,Low,0.4%,0.4%,https://www.forexfactory.com/calendar/187-uk-revised-business-investment-qq
+Foreign Direct Investment ytd/y,CNY,12-22-2026,7:02am,Low,,-2.4%,https://www.forexfactory.com/calendar/457-ch-foreign-direct-investment-ytdy
+ADP Weekly Employment Change,USD,12-22-2026,1:15pm,Low,,1.3K,https://www.forexfactory.com/calendar/929-us-adp-weekly-employment-change
+NHPI m/m,CAD,12-22-2026,1:30pm,Low,-0.1%,-0.2%,https://www.forexfactory.com/calendar/259-ca-nhpi-mm
+CB Leading Index m/m,CNY,12-22-2026,2:00pm,Low,,-0.3%,https://www.forexfactory.com/calendar/495-ch-cb-leading-index-mm
+CB Consumer Confidence,USD,12-22-2026,3:00pm,Medium,101.6,103.3,https://www.forexfactory.com/calendar/208-us-cb-consumer-confidence
+Richmond Manufacturing Index,USD,12-22-2026,3:00pm,Low,4,3,https://www.forexfactory.com/calendar/186-us-richmond-manufacturing-index
+API Weekly Statistical Bulletin,USD,12-22-2026,9:30pm,Low,,,https://www.forexfactory.com/calendar/754-us-api-weekly-statistical-bulletin
+Monetary Policy Meeting Minutes,JPY,12-22-2026,11:50pm,Low,,,https://www.forexfactory.com/calendar/306-jn-monetary-policy-meeting-minutes
+UBS Economic Expectations,CHF,12-23-2026,9:00am,Low,,2.3,https://www.forexfactory.com/calendar/315-sz-ubs-economic-expectations
+GDP m/m,CAD,12-23-2026,1:30pm,High,0.2%,-0.3%,https://www.forexfactory.com/calendar/29-ca-gdp-mm
+Core PCE Price Index m/m,USD,12-23-2026,1:30pm,High,0.2%,0.3%,https://www.forexfactory.com/calendar/85-us-core-pce-price-index-mm
+Final GDP q/q,USD,12-23-2026,1:30pm,High,4.3%,4.3%,https://www.forexfactory.com/calendar/28-us-final-gdp-qq
+Final GDP Price Index q/q,USD,12-23-2026,1:30pm,Medium,1.9%,1.9%,https://www.forexfactory.com/calendar/46-us-final-gdp-price-index-qq
+Core Durable Goods Orders m/m,USD,12-23-2026,1:30pm,Low,0.4%,0.5%,https://www.forexfactory.com/calendar/350-us-core-durable-goods-orders-mm
+Durable Goods Orders m/m,USD,12-23-2026,1:30pm,Low,-0.5%,0.2%,https://www.forexfactory.com/calendar/349-us-durable-goods-orders-mm
+Personal Income m/m,USD,12-23-2026,1:30pm,Low,0.3%,0.7%,https://www.forexfactory.com/calendar/360-us-personal-income-mm
+Personal Spending m/m,USD,12-23-2026,1:30pm,Low,0.3%,0.3%,https://www.forexfactory.com/calendar/356-us-personal-spending-mm
+New Home Sales,USD,12-23-2026,3:00pm,Low,655K,701K,https://www.forexfactory.com/calendar/231-us-new-home-sales
+Crude Oil Inventories,USD,12-23-2026,3:30pm,Low,,-2.1M,https://www.forexfactory.com/calendar/10-us-crude-oil-inventories
+Natural Gas Storage,USD,12-23-2026,5:00pm,Low,,-55B,https://www.forexfactory.com/calendar/26-us-natural-gas-storage
+BOC Summary of Deliberations,CAD,12-23-2026,6:30pm,Low,,,https://www.forexfactory.com/calendar/891-ca-boc-summary-of-deliberations
+SPPI y/y,JPY,12-23-2026,11:50pm,Low,4.0%,4.2%,https://www.forexfactory.com/calendar/176-jn-sppi-yy
+BOJ Gov Ueda Speaks,JPY,12-24-2026,1:05am,High,,,https://www.forexfactory.com/calendar/892-jn-boj-gov-ueda-speaks
+German Bank Holiday,EUR,12-24-2026,7:02am,Holiday,,,https://www.forexfactory.com/calendar/391-ge-bank-holiday
+Unemployment Claims,USD,12-24-2026,1:30pm,Low,190K,181K,https://www.forexfactory.com/calendar/11-us-unemployment-claims
+Bank Holiday,NZD,12-24-2026,8:00pm,Holiday,,,https://www.forexfactory.com/calendar/395-nz-bank-holiday
+Bank Holiday,AUD,12-24-2026,9:00pm,Holiday,,,https://www.forexfactory.com/calendar/394-au-bank-holiday
+Tokyo Core CPI y/y,JPY,12-24-2026,11:30pm,Medium,3.2%,2.9%,https://www.forexfactory.com/calendar/175-jn-tokyo-core-cpi-yy
+Unemployment Rate,JPY,12-24-2026,11:30pm,Low,2.4%,2.4%,https://www.forexfactory.com/calendar/63-jn-unemployment-rate
+Housing Starts y/y,JPY,12-25-2026,5:00am,Low,0.5%,-10.0%,https://www.forexfactory.com/calendar/228-jn-housing-starts-yy
+Bank Holiday,CHF,12-25-2026,7:00am,Holiday,,,https://www.forexfactory.com/calendar/392-sz-bank-holiday
+French Bank Holiday,EUR,12-25-2026,7:01am,Holiday,,,https://www.forexfactory.com/calendar/396-fr-bank-holiday
+German Bank Holiday,EUR,12-25-2026,7:02am,Holiday,,,https://www.forexfactory.com/calendar/391-ge-bank-holiday
+Italian Bank Holiday,EUR,12-25-2026,7:03am,Holiday,,,https://www.forexfactory.com/calendar/397-it-bank-holiday
+Bank Holiday,GBP,12-25-2026,8:00am,Holiday,,,https://www.forexfactory.com/calendar/390-uk-bank-holiday
+Bank Holiday,CAD,12-25-2026,1:00pm,Holiday,,,https://www.forexfactory.com/calendar/389-ca-bank-holiday
+Bank Holiday,USD,12-25-2026,1:00pm,Holiday,,,https://www.forexfactory.com/calendar/370-us-bank-holiday
